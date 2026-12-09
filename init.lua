@@ -1,5 +1,3 @@
-require("Config.Options")
 require("Config.Keybinds")
-require("Lsp.Lsp")
 require("Config.Lazy")
-require("Plugins.Catppuccin")
+require("Config.Options")

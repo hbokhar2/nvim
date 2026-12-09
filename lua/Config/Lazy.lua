@@ -18,7 +18,24 @@ require("lazy").setup({
 	spec = {
 		{ import = "Plugins" },
 	},
-
-	install = { colorscheme = { "habamax" } },
-	checker = { enabled = true },
+	defaults = {
+		lazy = false,
+		version = false,
+	},
+	install = { colorscheme = { "tokyonight", "habamax" } },
+	checker = {
+		enabled = true,
+		notify = false,
+	},
+	performance = {
+		rtp = {
+			disabled_plugins = {
+				"gzip",
+				"tarPlugin",
+				"tohtml",
+				"tutor",
+				"zipPlugin",
+			},
+		},
+	},
 })
