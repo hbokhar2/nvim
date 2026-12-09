@@ -1,3 +1,3 @@
-require("Keybinds")
-require("Lsp")
-require("Options")
+require("Config.Keybinds")
+require("Config.Lazy")
+require("Config.Options")
